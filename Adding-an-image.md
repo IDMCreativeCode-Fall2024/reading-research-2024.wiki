@@ -1,1 +1,1 @@
-![Vera Molner Stuctured Quadilateres](molner_structuredequadrilateres.jpg)
+![Vera Molner Stuctured Quadilateres](https://github.com/IDMCreativeCode-Fall2024/reading-research-2024/blob/main/molner_structuredequadrilateres.jpg?raw=true)
